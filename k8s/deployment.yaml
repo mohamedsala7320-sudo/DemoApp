@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: demoapp
-          image: mosala7320/demoapp:3
+          image: mosala7320/demoapp:1
           ports:
             - containerPort: 8080
